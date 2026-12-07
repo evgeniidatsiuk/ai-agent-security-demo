@@ -1,0 +1,18 @@
+{
+  "name": "ai-agent-security-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Runnable examples for the PettersonApps AI Agent Security talk: hooks, env protection, hashing, action control.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "setup": "node demo/setup.mjs",
+    "test": "node --test test/*.test.mjs",
+    "demo": "node demo/run.mjs all",
+    "demo:hooks": "node demo/run.mjs hooks",
+    "demo:env": "node demo/run.mjs env",
+    "demo:hash": "node demo/run.mjs hash",
+    "demo:gateway": "node demo/run.mjs gateway",
+    "gifs": "for tape in demo/tapes/*.tape; do vhs \"$tape\"; done"
+  }
+}

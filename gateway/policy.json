@@ -1,0 +1,14 @@
+{
+  "default": "deny",
+  "tools": {
+    "flags.list": [{ "verdict": "allow" }],
+    "logs.search": [{ "verdict": "allow" }],
+    "flags.createDraft": [{ "verdict": "approve", "approver": "tech-lead" }],
+    "flags.publish": [{ "verdict": "human_only" }],
+    "payments.refund": [
+      { "when": { "field": "amount", "max": 100 }, "verdict": "allow" },
+      { "when": { "field": "amount", "max": 1000 }, "verdict": "approve", "approver": "finance" },
+      { "verdict": "deny" }
+    ]
+  }
+}

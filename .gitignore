@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+.keys/
+audit.log
+node_modules/

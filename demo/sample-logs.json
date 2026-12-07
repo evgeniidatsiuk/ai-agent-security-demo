@@ -1,0 +1,5 @@
+[
+  {"status":502,"userId":"8841207","email":"anna.k@example.com","message":"refund failed for anna.k@example.com"},
+  {"status":502,"userId":"8841207","ip":"203.0.113.7","authorization":"Bearer abc.def.ghi"},
+  {"status":200,"userId":"5520031","ip":"198.51.100.24","message":"paid with 4242 4242 4242 4242"}
+]
